@@ -51,7 +51,7 @@ export default function TranslationPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20translator%20working%20with%20multiple%20languages%20on%20computer%20screen%2C%20modern%20workspace%20with%20international%20flags%20and%20documents%2C%20focused%20professional%20environment%2C%20cultural%20diversity%20theme%2C%20natural%20lighting%2C%20high%20detail%20photography&width=600&height=800&seq=tr1&orientation=portrait"
+                src="/media/photos/successful-diverse-team-of-black-a906.webp"
                 alt="Translation Services"
                 className="w-full h-full object-cover object-top"
               />

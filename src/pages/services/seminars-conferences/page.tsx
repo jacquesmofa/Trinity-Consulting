@@ -8,7 +8,7 @@ export default function SeminarsConferencesPage() {
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center space-x-3 cursor-pointer">
-              <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-12 w-auto" />
+              <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-12 w-auto" />
               <div className="border-b-2 border-red-600 pb-1">
                 <span className="text-white font-bold text-xl tracking-wide">TICS</span>
               </div>
@@ -53,7 +53,7 @@ export default function SeminarsConferencesPage() {
             <div className="relative">
               <div className="w-full h-96 rounded-3xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=professional%20business%20conference%20with%20black%20keynote%20speaker%20presenting%20to%20large%20audience%20modern%20conference%20hall%20engaged%20attendees%20taking%20notes%20networking%20event%20corporate%20seminar%20setting&width=800&height=600&seq=seminar001&orientation=landscape" 
+                  src="/media/photos/professional-black-male-strategist-in-fd73.webp" 
                   alt="Conference Event" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -70,7 +70,7 @@ export default function SeminarsConferencesPage() {
             <div className="relative">
               <div className="w-full h-96 rounded-3xl overflow-hidden shadow-xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=diverse%20group%20of%20black%20professionals%20networking%20at%20business%20conference%20modern%20venue%20interactive%20panel%20discussion%20thought%20leaders%20sharing%20insights%20collaborative%20learning%20environment&width=700&height=600&seq=seminar002&orientation=portrait" 
+                  src="/media/photos/diverse-team-of-black-professionals-5dca.webp" 
                   alt="Networking Event" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -290,7 +290,7 @@ export default function SeminarsConferencesPage() {
             <div className="relative">
               <div className="w-full h-full rounded-3xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=successful%20business%20conference%20attendees%20networking%20black%20professionals%20exchanging%20business%20cards%20modern%20corporate%20event%20happy%20engaged%20participants%20professional%20atmosphere&width=700&height=800&seq=seminar003&orientation=portrait" 
+                  src="/media/photos/black-female-executive-leading-workshop-a8a9.webp" 
                   alt="Event Success" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -324,7 +324,7 @@ export default function SeminarsConferencesPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <Link to="/" className="inline-block mb-4 cursor-pointer">
-                <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-16" />
+                <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-16" />
               </Link>
               <Link to="/" className="block mb-4 cursor-pointer">
                 <span className="text-white font-bold text-xl tracking-wide hover:text-red-600 transition-colors">TICS</span>

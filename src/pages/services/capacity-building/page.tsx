@@ -56,7 +56,7 @@ export default function CapacityBuildingPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20business%20consultants%20working%20with%20diverse%20team%20on%20organizational%20development%20and%20capacity%20building%20in%20modern%20office%2C%20collaborative%20meeting%2C%20strategic%20planning%20session%2C%20professional%20photography%2C%20natural%20lighting%2C%20high%20quality&width=600&height=800&seq=capacity-building-hero&orientation=portrait"
+                src="/media/photos/diverse-team-of-black-professionals-5dca.webp"
                 alt="Capacity Building"
                 className="w-full h-full object-cover object-top"
               />

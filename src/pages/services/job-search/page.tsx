@@ -44,7 +44,7 @@ export default function JobSearchPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20career%20counselor%20helping%20job%20seeker%20with%20resume%20review%2C%20one-on-one%20career%20guidance%20session%2C%20supportive%20mentoring%2C%20modern%20office%20setting%2C%20professional%20photography%2C%20warm%20natural%20lighting%2C%20high%20quality&width=600&height=800&seq=job-search-hero&orientation=portrait"
+                src="/media/photos/professional-black-male-consultant-in-5459.webp"
                 alt="Job Search Support"
                 className="w-full h-full object-cover object-top"
               />

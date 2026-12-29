@@ -44,7 +44,7 @@ export default function CoachingLifeSkillsPage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20life%20coach%20mentoring%20young%20professional%20in%20modern%20office%20setting%2C%20one-on-one%20coaching%20session%2C%20supportive%20conversation%2C%20personal%20development%2C%20professional%20photography%2C%20warm%20natural%20lighting%2C%20high%20quality&width=600&height=800&seq=coaching-hero&orientation=portrait"
+                src="/media/photos/black-business-consultant-presenting-data-3ba9.webp"
                 alt="Coaching Session"
                 className="w-full h-full object-cover object-top"
               />

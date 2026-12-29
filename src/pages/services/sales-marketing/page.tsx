@@ -51,7 +51,7 @@ export default function SalesMarketingPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20marketing%20team%20collaborating%20on%20campaign%20strategy%2C%20modern%20office%20with%20marketing%20materials%20and%20digital%20screens%2C%20creative%20brainstorming%20session%2C%20diverse%20team%20members%20engaged%20in%20discussion%2C%20bright%20professional%20environment%2C%20high%20detail%20photography&width=600&height=800&seq=sm1&orientation=portrait"
+                src="/media/photos/diverse-team-of-professionals-collaborating-8872.webp"
                 alt="Sales and Marketing"
                 className="w-full h-full object-cover object-top"
               />

@@ -51,7 +51,7 @@ export default function RacialSocialEquityPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Diverse%20group%20of%20Black%20professionals%20and%20community%20leaders%20in%20collaborative%20meeting%20discussing%20equity%20and%20inclusion%2C%20warm%20professional%20environment%2C%20engaged%20conversation%2C%20modern%20office%20setting%2C%20natural%20lighting%2C%20authentic%20representation%2C%20high%20detail%20photography&width=600&height=800&seq=rse1&orientation=portrait"
+                src="/media/photos/black-community-leaders-and-professionals-0419.webp"
                 alt="Racial and Social Equity"
                 className="w-full h-full object-cover object-top"
               />

@@ -56,7 +56,7 @@ export default function StrategicPlanningPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20business%20executives%20in%20strategic%20planning%20session%2C%20diverse%20leadership%20team%20around%20conference%20table%20with%20charts%20and%20documents%2C%20collaborative%20business%20meeting%2C%20modern%20boardroom%2C%20professional%20photography%2C%20natural%20lighting%2C%20high%20quality&width=600&height=800&seq=strategic-planning-hero&orientation=portrait"
+                src="/media/photos/diverse-group-of-black-professionals-c22d.webp"
                 alt="Strategic Planning"
                 className="w-full h-full object-cover object-top"
               />

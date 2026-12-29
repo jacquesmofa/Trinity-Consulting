@@ -51,7 +51,7 @@ export default function BusinessRegistrationPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20entrepreneur%20signing%20business%20documents%20at%20modern%20desk%2C%20confident%20expression%2C%20business%20registration%20papers%20visible%2C%20professional%20office%20environment%2C%20natural%20lighting%2C%20success%20and%20new%20beginnings%20theme%2C%20high%20detail%20photography&width=600&height=800&seq=br1&orientation=portrait"
+                src="/media/photos/successful-black-entrepreneur-celebrating-bu-cb4c.webp"
                 alt="Business Registration"
                 className="w-full h-full object-cover object-top"
               />

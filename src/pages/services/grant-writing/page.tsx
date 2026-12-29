@@ -8,7 +8,7 @@ export default function GrantWritingPage() {
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center space-x-3 cursor-pointer">
-              <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-12 w-auto" />
+              <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-12 w-auto" />
               <div className="border-b-2 border-red-600 pb-1">
                 <span className="text-white font-bold text-xl tracking-wide">TICS</span>
               </div>
@@ -53,7 +53,7 @@ export default function GrantWritingPage() {
             <div className="relative">
               <div className="w-full h-96 rounded-3xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=black%20professional%20grant%20writer%20working%20on%20laptop%20reviewing%20funding%20documents%20modern%20office%20setting%20focused%20concentration%20professional%20business%20environment%20organized%20workspace%20with%20papers%20and%20coffee&width=800&height=600&seq=grant001&orientation=landscape" 
+                  src="/media/photos/professional-black-male-consultant-in-5459.webp" 
                   alt="Grant Writing" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -94,7 +94,7 @@ export default function GrantWritingPage() {
             <div className="relative">
               <div className="w-full h-96 rounded-3xl overflow-hidden shadow-xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=successful%20black%20business%20team%20celebrating%20grant%20approval%20holding%20documents%20smiling%20professionals%20in%20modern%20office%20achievement%20moment%20collaborative%20success%20corporate%20environment&width=700&height=600&seq=grant002&orientation=portrait" 
+                  src="/media/photos/successful-diverse-team-of-black-a906.webp" 
                   alt="Grant Success" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -376,7 +376,7 @@ export default function GrantWritingPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <Link to="/" className="inline-block mb-4 cursor-pointer">
-                <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-16" />
+                <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-16" />
               </Link>
               <Link to="/" className="block mb-4 cursor-pointer">
                 <span className="text-white font-bold text-xl tracking-wide hover:text-red-600 transition-colors">TICS</span>

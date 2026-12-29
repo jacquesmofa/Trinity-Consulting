@@ -70,7 +70,7 @@ export default function WhyUsPage() {
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center space-x-3 cursor-pointer">
-              <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-12 w-auto" />
+              <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-12 w-auto" />
               <div className="border-b-2 border-red-600 pb-1">
                 <span className="text-white font-bold text-xl tracking-wide">TICS</span>
               </div>
@@ -97,7 +97,7 @@ export default function WhyUsPage() {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 w-full h-full">
           <img 
-            src="https://readdy.ai/api/search-image?query=successful%20diverse%20team%20of%20black%20professionals%20celebrating%20achievement%20in%20modern%20office%20high-five%20teamwork%20collaboration%20victory%20professional%20business%20environment&width=1920&height=800&seq=whyus-hero001&orientation=landscape" 
+            src="/media/photos/successful-diverse-team-of-black-a906.webp" 
             alt="Why Choose TICS" 
             className="w-full h-full object-cover object-center"
           />
@@ -234,7 +234,7 @@ export default function WhyUsPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <div className="w-full h-64">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=black%20business%20consultant%20presenting%20data%20analytics%20on%20screen%20to%20diverse%20team%20modern%20office%20professional%20meeting&width=400&height=500&seq=impact001&orientation=portrait" 
+                    src="/media/photos/black-business-consultant-presenting-data-3ba9.webp" 
                     alt="TICS Impact" 
                     className="w-full h-full object-cover object-center"
                   />
@@ -243,7 +243,7 @@ export default function WhyUsPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl mt-12">
                 <div className="w-full h-64">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=diverse%20team%20of%20professionals%20collaborating%20on%20strategy%20whiteboard%20brainstorming%20session%20modern%20workspace&width=400&height=500&seq=impact002&orientation=portrait" 
+                    src="/media/photos/diverse-team-of-professionals-collaborating-8872.webp" 
                     alt="Collaboration" 
                     className="w-full h-full object-cover object-center"
                   />
@@ -252,7 +252,7 @@ export default function WhyUsPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl -mt-12">
                 <div className="w-full h-64">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=black%20female%20executive%20leading%20workshop%20training%20session%20engaged%20participants%20professional%20development&width=400&height=500&seq=impact003&orientation=portrait" 
+                    src="/media/photos/black-female-executive-leading-workshop-a8a9.webp" 
                     alt="Training" 
                     className="w-full h-full object-cover object-center"
                   />
@@ -261,7 +261,7 @@ export default function WhyUsPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <div className="w-full h-64">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=successful%20black%20entrepreneur%20celebrating%20business%20achievement%20modern%20office%20professional%20success&width=400&height=500&seq=impact004&orientation=portrait" 
+                    src="/media/photos/successful-black-entrepreneur-celebrating-bu-cb4c.webp" 
                     alt="Success" 
                     className="w-full h-full object-cover object-center"
                   />
@@ -305,7 +305,7 @@ export default function WhyUsPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <Link to="/" className="inline-block mb-4 cursor-pointer">
-                <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-16" />
+                <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-16" />
               </Link>
               <Link to="/" className="block mb-4 cursor-pointer">
                 <span className="text-white font-bold text-xl tracking-wide hover:text-red-600 transition-colors">TICS</span>

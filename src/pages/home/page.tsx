@@ -108,7 +108,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center space-x-3 cursor-pointer">
-              <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-12 w-auto" loading="eager" />
+              <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-12 w-auto" loading="eager" />
               <div className="border-b-2 border-red-600 pb-1">
                 <span className="text-white font-bold text-xl tracking-wide">TICS</span>
               </div>
@@ -135,7 +135,7 @@ export default function HomePage() {
       <section className="relative h-screen w-full flex items-center overflow-hidden">
         <div className="absolute inset-0 w-full h-full">
           <img 
-            src="https://readdy.ai/api/search-image?query=diverse%20group%20of%20black%20professionals%20in%20modern%20corporate%20boardroom%20having%20strategic%20meeting%20with%20laptops%20and%20documents%20professional%20business%20setting%20with%20glass%20walls%20natural%20lighting%20collaborative%20atmosphere%20high%20quality%20corporate%20photography&width=1920&height=1080&seq=hero001&orientation=landscape" 
+            src="/media/photos/diverse-group-of-black-professionals-c22d.webp" 
             alt="TICS Team - Strategic Business Consulting" 
             className="w-full h-full object-cover object-center"
             loading="eager"
@@ -202,7 +202,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.slice(0, 4).map((service, index) => (
-              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 0 ? `url('https://readdy.ai/api/search-image?query=black%20professional%20consultant%20working%20on%20laptop%20in%20modern%20office%20simple%20clean%20background%20professional%20business%20environment&width=400&height=300&seq=bg00${index}&orientation=landscape')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
+              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 0 ? `url('/media/photos/professional-black-male-consultant-in-5459-sm.webp')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
                 <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mb-4">
                   <i className={`${service.icon} text-white text-xl`}></i>
                 </div>
@@ -218,7 +218,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
             {services.slice(4, 7).map((service, index) => (
-              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 1 ? `url('https://readdy.ai/api/search-image?query=black%20business%20professional%20in%20consultation%20meeting%20modern%20corporate%20setting%20simple%20background&width=400&height=300&seq=bg00${index + 4}&orientation=landscape')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
+              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 1 ? `url('/media/photos/professional-black-male-strategist-in-fd73-sm.webp')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
                 <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mb-4">
                   <i className={`${service.icon} text-white text-xl`}></i>
                 </div>
@@ -234,7 +234,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
             {services.slice(7, 10).map((service, index) => (
-              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 0 ? `url('https://readdy.ai/api/search-image?query=black%20professional%20team%20collaborating%20in%20modern%20workspace%20business%20consulting%20environment%20simple%20background&width=400&height=300&seq=bg00${index + 7}&orientation=landscape')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
+              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 0 ? `url('/media/photos/diverse-team-of-professionals-collaborating-8872-sm.webp')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
                 <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mb-4">
                   <i className={`${service.icon} text-white text-xl`}></i>
                 </div>
@@ -250,7 +250,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 max-w-4xl mx-auto">
             {services.slice(10, 12).map((service, index) => (
-              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 1 ? `url('https://readdy.ai/api/search-image?query=black%20business%20consultant%20providing%20professional%20services%20modern%20office%20environment%20simple%20clean%20background&width=400&height=300&seq=bg00${index + 10}&orientation=landscape')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
+              <div key={service.id} className="bg-white rounded-3xl p-6 border-l-4 border-red-600 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-pointer" style={{ backgroundImage: index % 2 === 1 ? `url('/media/photos/diverse-group-of-black-professionals-c22d-sm.webp')` : 'none', backgroundSize: 'cover', backgroundPosition: 'center', backgroundBlendMode: 'overlay', backgroundColor: 'rgba(255,255,255,0.95)' }}>
                 <div className="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center mb-4">
                   <i className={`${service.icon} text-white text-xl`}></i>
                 </div>
@@ -280,7 +280,7 @@ export default function HomePage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <div className="w-full h-80">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=black%20community%20leaders%20and%20professionals%20engaged%20in%20collaborative%20community%20development%20meeting%20diverse%20group%20working%20together%20on%20social%20impact%20initiatives%20warm%20inclusive%20atmosphere%20professional%20setting&width=600&height=400&seq=impact001&orientation=landscape" 
+                    src="/media/photos/black-community-leaders-and-professionals-0419.webp" 
                     alt="Community Impact" 
                     className="w-full h-full object-cover object-center"
                     loading="lazy"
@@ -358,7 +358,7 @@ export default function HomePage() {
       <section className="relative py-24 overflow-hidden" id="location" data-animate>
         <div className="absolute inset-0 w-full h-full">
           <img 
-            src="https://readdy.ai/api/search-image?query=brampton%20ontario%20city%20skyline%20at%20dusk%20with%20modern%20buildings%20and%20warm%20golden%20hour%20lighting%20urban%20landscape%20professional%20cityscape%20photography&width=1920&height=600&seq=location001&orientation=landscape" 
+            src="/media/photos/brampton-ontario-city-skyline-at-a7c3.webp" 
             alt="Brampton Skyline" 
             className="w-full h-full object-cover object-center"
             loading="lazy"
@@ -542,7 +542,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <Link to="/" className="inline-block mb-4 cursor-pointer">
-                <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-16" loading="lazy" />
+                <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-16" loading="lazy" />
               </Link>
               <Link to="/" className="block mb-4 cursor-pointer">
                 <span className="text-white font-bold text-xl tracking-wide hover:text-red-600 transition-colors">TICS</span>

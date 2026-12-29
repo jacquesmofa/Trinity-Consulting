@@ -21,12 +21,12 @@ export default function AboutPage() {
   ];
 
   const team = [
-    { name: 'Dr. Michael Thompson', role: 'Founder & Chief Strategist', image: 'https://readdy.ai/api/search-image?query=distinguished%20black%20male%20executive%20consultant%20in%20professional%20suit%20confident%20leadership%20portrait%20modern%20office%20background%20corporate%20headshot&width=400&height=500&seq=team001&orientation=portrait', bio: 'With over 25 years of experience in strategic consulting, Dr. Thompson founded TICS to bridge the gap between vision and execution for organizations across diverse sectors.' },
-    { name: 'Sarah Johnson', role: 'Director of Capacity Building', image: 'https://readdy.ai/api/search-image?query=professional%20black%20female%20director%20in%20business%20attire%20warm%20confident%20smile%20executive%20portrait%20clean%20modern%20background&width=400&height=500&seq=team002&orientation=portrait', bio: 'Sarah brings 15 years of expertise in organizational development, helping nonprofits and businesses build sustainable infrastructure for long-term success.' },
-    { name: 'Marcus Williams', role: 'Lead Grant Writer & Evaluator', image: 'https://readdy.ai/api/search-image?query=professional%20black%20male%20consultant%20in%20business%20casual%20attire%20friendly%20professional%20demeanor%20modern%20office%20portrait&width=400&height=500&seq=team003&orientation=portrait', bio: 'Marcus has secured over $50 million in funding for clients through compelling grant proposals and comprehensive program evaluations.' },
-    { name: 'Dr. Aisha Davis', role: 'Equity & Inclusion Specialist', image: 'https://readdy.ai/api/search-image?query=professional%20black%20female%20specialist%20in%20elegant%20business%20attire%20confident%20warm%20expression%20executive%20headshot%20neutral%20background&width=400&height=500&seq=team004&orientation=portrait', bio: 'Dr. Davis leads our racial and social equity initiatives, helping organizations create inclusive cultures and address systemic barriers.' },
-    { name: 'James Carter', role: 'Business Development Strategist', image: 'https://readdy.ai/api/search-image?query=professional%20black%20male%20strategist%20in%20modern%20business%20suit%20confident%20professional%20portrait%20corporate%20setting&width=400&height=500&seq=team005&orientation=portrait', bio: 'James specializes in sales, marketing, and business analysis, driving revenue growth and market expansion for our diverse client base.' },
-    { name: 'Lisa Anderson', role: 'Training & Coaching Director', image: 'https://readdy.ai/api/search-image?query=professional%20black%20female%20coach%20in%20professional%20attire%20inspiring%20confident%20smile%20executive%20portrait%20clean%20background&width=400&height=500&seq=team006&orientation=portrait', bio: 'Lisa designs and delivers transformative training programs and coaching services that unlock potential and drive organizational excellence.' }
+    { name: 'Dr. Michael Thompson', role: 'Founder & Chief Strategist', image: '/media/photos/distinguished-black-male-executive-consultan-6c68.webp', bio: 'With over 25 years of experience in strategic consulting, Dr. Thompson founded TICS to bridge the gap between vision and execution for organizations across diverse sectors.' },
+    { name: 'Sarah Johnson', role: 'Director of Capacity Building', image: '/media/photos/professional-black-female-director-in-f7bd.webp', bio: 'Sarah brings 15 years of expertise in organizational development, helping nonprofits and businesses build sustainable infrastructure for long-term success.' },
+    { name: 'Marcus Williams', role: 'Lead Grant Writer & Evaluator', image: '/media/photos/professional-black-male-consultant-in-5459.webp', bio: 'Marcus has secured over $50 million in funding for clients through compelling grant proposals and comprehensive program evaluations.' },
+    { name: 'Dr. Aisha Davis', role: 'Equity & Inclusion Specialist', image: '/media/photos/professional-black-female-specialist-in-5d20.webp', bio: 'Dr. Davis leads our racial and social equity initiatives, helping organizations create inclusive cultures and address systemic barriers.' },
+    { name: 'James Carter', role: 'Business Development Strategist', image: '/media/photos/professional-black-male-strategist-in-fd73.webp', bio: 'James specializes in sales, marketing, and business analysis, driving revenue growth and market expansion for our diverse client base.' },
+    { name: 'Lisa Anderson', role: 'Training & Coaching Director', image: '/media/photos/professional-black-female-coach-in-413f.webp', bio: 'Lisa designs and delivers transformative training programs and coaching services that unlock potential and drive organizational excellence.' }
   ];
 
   const values = [
@@ -45,7 +45,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center space-x-3 cursor-pointer">
-              <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-12 w-auto" />
+              <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-12 w-auto" />
               <div className="border-b-2 border-red-600 pb-1">
                 <span className="text-white font-bold text-xl tracking-wide">TICS</span>
               </div>
@@ -72,7 +72,7 @@ export default function AboutPage() {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 w-full h-full">
           <img 
-            src="https://readdy.ai/api/search-image?query=modern%20corporate%20office%20building%20exterior%20with%20glass%20facade%20professional%20business%20architecture%20brampton%20ontario%20urban%20landscape%20blue%20sky%20professional%20photography&width=1920&height=800&seq=about-hero001&orientation=landscape" 
+            src="/media/photos/modern-corporate-office-building-exterior-1bc9.webp" 
             alt="TICS Office" 
             className="w-full h-full object-cover object-center"
           />
@@ -93,7 +93,7 @@ export default function AboutPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl mb-8">
                 <div className="w-full h-96">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=diverse%20team%20of%20black%20professionals%20in%20modern%20boardroom%20strategic%20planning%20session%20collaborative%20meeting%20with%20documents%20and%20laptops%20professional%20business%20environment&width=800&height=600&seq=mission001&orientation=landscape" 
+                    src="/media/photos/diverse-team-of-black-professionals-5dca.webp" 
                     alt="TICS Mission" 
                     className="w-full h-full object-cover object-center"
                   />
@@ -102,7 +102,7 @@ export default function AboutPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <div className="w-full h-96">
                   <img 
-                    src="https://readdy.ai/api/search-image?query=black%20business%20consultant%20presenting%20strategy%20to%20diverse%20team%20modern%20office%20setting%20professional%20consultation%20meeting%20inspiring%20leadership&width=800&height=600&seq=vision001&orientation=landscape" 
+                    src="/media/photos/black-business-consultant-presenting-strateg-89ad.webp" 
                     alt="TICS Vision" 
                     className="w-full h-full object-cover object-center"
                   />
@@ -253,7 +253,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <Link to="/" className="inline-block mb-4 cursor-pointer">
-                <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-16" />
+                <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-16" />
               </Link>
               <Link to="/" className="block mb-4 cursor-pointer">
                 <span className="text-white font-bold text-xl tracking-wide hover:text-red-600 transition-colors">TICS</span>

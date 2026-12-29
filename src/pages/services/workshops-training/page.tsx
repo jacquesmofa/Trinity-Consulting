@@ -8,7 +8,7 @@ export default function WorkshopsTrainingPage() {
         <div className="max-w-7xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center space-x-3 cursor-pointer">
-              <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-12 w-auto" />
+              <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-12 w-auto" />
               <div className="border-b-2 border-red-600 pb-1">
                 <span className="text-white font-bold text-xl tracking-wide">TICS</span>
               </div>
@@ -53,7 +53,7 @@ export default function WorkshopsTrainingPage() {
             <div className="relative">
               <div className="w-full h-96 rounded-3xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=diverse%20group%20of%20black%20professionals%20in%20modern%20training%20workshop%20interactive%20learning%20session%20with%20instructor%20presenting%20on%20whiteboard%20collaborative%20team%20building%20environment%20professional%20corporate%20training%20setting&width=800&height=600&seq=workshop001&orientation=landscape" 
+                  src="/media/photos/black-business-consultant-presenting-strateg-89ad.webp" 
                   alt="Workshop Training" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -89,7 +89,7 @@ export default function WorkshopsTrainingPage() {
             <div className="relative">
               <div className="w-full h-96 rounded-3xl overflow-hidden shadow-xl">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=black%20business%20trainer%20leading%20professional%20development%20workshop%20engaged%20participants%20taking%20notes%20modern%20corporate%20training%20room%20collaborative%20learning%20atmosphere&width=700&height=600&seq=workshop002&orientation=portrait" 
+                  src="/media/photos/black-female-executive-leading-workshop-a8a9.webp" 
                   alt="Training Session" 
                   className="w-full h-full object-cover object-center"
                 />
@@ -263,7 +263,7 @@ export default function WorkshopsTrainingPage() {
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
               <Link to="/" className="inline-block mb-4 cursor-pointer">
-                <img src="https://public.readdy.ai/ai/img_res/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.png" alt="TICS Logo" className="h-16" />
+                <img src="/media/photos/8a4b251a-be39-4051-b57b-15cbe3fcf2cc.webp" alt="TICS Logo" className="h-16" />
               </Link>
               <Link to="/" className="block mb-4 cursor-pointer">
                 <span className="text-white font-bold text-xl tracking-wide hover:text-red-600 transition-colors">TICS</span>

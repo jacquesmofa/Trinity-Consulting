@@ -51,7 +51,7 @@ export default function BusinessAnalysisPage() {
             </div>
             <div className="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Professional%20Black%20business%20analyst%20working%20with%20data%20charts%20and%20graphs%20on%20multiple%20screens%2C%20modern%20office%20environment%2C%20focused%20expression%2C%20business%20intelligence%20dashboard%20visible%2C%20corporate%20setting%2C%20natural%20lighting%2C%20high%20detail%20photography%2C%20professional%20atmosphere&width=600&height=800&seq=ba1&orientation=portrait"
+                src="/media/photos/professional-black-male-strategist-in-fd73.webp"
                 alt="Business Analysis"
                 className="w-full h-full object-cover object-top"
               />
